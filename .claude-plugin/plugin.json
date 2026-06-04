@@ -1,0 +1,17 @@
+{
+  "name": "uxr-tools",
+  "description": "Usability research tools for Integrate PMs and designers — research planning, session synthesis, and findings publishing",
+  "version": "1.0.0",
+  "author": {
+    "name": "C.K. Worrell",
+    "email": "ck.worrell@integrate.com"
+  },
+  "keywords": [
+    "uxr",
+    "usability",
+    "research",
+    "synthesis",
+    "findings",
+    "design"
+  ]
+}
